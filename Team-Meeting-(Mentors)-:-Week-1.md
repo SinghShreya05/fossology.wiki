@@ -33,5 +33,5 @@ Omar AbdelSamea
 5. The number of datasets generated will depend on the number of paras + Nsamples.
 6. Regex from SPDX released [licenses.json](https://spdx.org/licenses/licenses.json) and [exceptions.json](https://spdx.org/licenses/exceptions.json) can be extracted by redirecting to detailsUrl of JSON file -> standardLicenseTemplate (regex) -> licenseText (complete text).
 ## Workbook for the Week (Colab Notebook)
-1. [Workbook-1](https://colab.research.google.com/drive/1Q49H5RhZ8Z6aG6EYQJlxbo4JOvAg8K0v?usp=sharing)
-2. [Workbook-2](https://colab.research.google.com/drive/1z6X27pGzDIO2dHdfwYnpWZy1kYhEK4Th?usp=sharing)
+1. [Workbook-1.ipynb](https://colab.research.google.com/drive/1Q49H5RhZ8Z6aG6EYQJlxbo4JOvAg8K0v?usp=sharing)
+2. [Workbook-2.ipynb](https://colab.research.google.com/drive/1z6X27pGzDIO2dHdfwYnpWZy1kYhEK4Th?usp=sharing)
