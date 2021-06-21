@@ -3,14 +3,19 @@ Gaurav Mishra
 ### Attendees
 Anupam Ghosh
 </br>
+
 Klaus Gmeinwieser
 </br>
+
 Vasudev Maduri
 </br>
+
 Kaushlendra Pratap Singh
 </br>
+
 Shreya Singh
 </br>
+
 Omar AbdelSamea
 </br>
 ### Outcomes and Implementation
