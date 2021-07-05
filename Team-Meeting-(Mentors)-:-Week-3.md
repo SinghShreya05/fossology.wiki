@@ -19,11 +19,11 @@ Shreya Singh
 Omar AbdelSamea
 </br>
 ### Outcomes and Implementation
-1. Generated Motosoto files using the Markov approach need to be validated using Nomos.
-2. To implement "ngram" approach so as to generate coherent regex statements.
-3. Extracted License header and regex from the STRINGS.in file and stored them in separate CSV files for SPDX and LT.
+1. Generated MIT-0, MIT, MITNFA, MIT-CMU, MIT-enna, MIT-feh, MIT-advertising, Apache-1.1, Apache-2.0, Apache-1.0 licenses and validated them using nomos.
+2. Implemented ngram + markov approach to generate files
+3. Discussion on Unclassified licenses and how will they be Used.
+4. Segregated different labeled license files. Results were better than the previous time.
+5. Working on a script to automate the entire process. 
 
-### Workbooks - All the rough and fair notebooks this week
-1. [License-Regex](https://drive.google.com/drive/u/2/folders/1ObmkfCON3VK6CCq3yovTn7xe1hIL2zaZ)
-2. [GeneratedMotosotoLicense](https://drive.google.com/drive/u/2/folders/1q6F-kXVEJdfjHzUppGQIloK_qEeRZflF)
-3. [FileGenerationUsingMarkov](https://colab.research.google.com/drive/1bR3O98q3k2oMq-cOg_-1F8QcJe3gpmDG?usp=sharing)
+### Resources
+1. [GeneratedFiles](https://drive.google.com/drive/folders/1Xax_nkc4e3hHZDompzO6ePKrH5lLoErV?usp=sharing)
