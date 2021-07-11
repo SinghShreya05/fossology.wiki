@@ -1,37 +1,39 @@
-### Organizer
-Gaurav Mishra
-### Attendees
+## Attendees
 Anupam Ghosh
 <br />
-Klaus Gmeinwieser
+Gaurav Mishra
 <br />
-Vasudev Maduri
+Vasudev
 <br />
 Ayush Bharadwaj
 <br />
-Kaushlendra Pratap Singh
-<br />
 Shreya Singh
 <br />
-Omar AbdelSamea
+Kaushlendra Pratap Singh
 <br />
-## Discussion
-1. To work on the script which will read files and extract/split licenses.
-2. To generate license statement along with [STRINGS.in](https://github.com/fossology/fossology/blob/master/src/nomos/agent/STRINGS.in) file SPDX released regex can be used. 
-<br />Links to which are [licenses.json](https://spdx.org/licenses/licenses.json) and [exceptions.json](https://spdx.org/licenses/exceptions.json)
-3. Suggested License statement generation to be done through regex using [intxeger](https://pypi.org/project/intxeger/)
-4. Discussed with the mentors to shift the codebase of Atarashi to dask/vaex which will boost the runtime.
-## Outline and Implementation
-1. I reused the [script.py](https://github.com/hastagAB/SPDX-OSS-Dataset/blob/master/script.py) file to split the files in different combination of paras and will create its combinations: like para1+para3, para2+para4 after each traversal.
-2. In general, in all licenses 60-70% of texts are the same and if the license belongs to the same organization with a different version then 90% of texts are the same. So increased dataset after splitting doesn't effectively contribute to improving semantic text similarity accuaracy.
-3. Regex from the nomos file is very prominent in determining the organization and its version. So, suppose using the intxeger we are able to generate "Nsamples", and add to all the paras, the randomness could be minimized.
+Omar AbdelSamea
+
+## Discussions
+1. Brainstormed on various ways through which dataset can be generated, and broke it down into different parts.
+2. Python library to be used in text generation using regex - Xeger/Intxeger
+3. To reuse [Script](https://github.com/hastagAB/SPDX-OSS-Dataset/blob/master/script.py) to n-gram the paragraphs of license texts and to generate different permutations and combinations of them.
+4. Regex of different licenses can be extracted from [licenses.json](https://spdx.org/licenses/licenses.json), [exceptions.json](https://spdx.org/licenses/exceptions.json), or [STRINGS.in](https://github.com/fossology/fossology/blob/master/src/nomos/agent/STRINGS.in)
+5. Shifting the codebase of Atarashi to dask/vaex which will boost the runtime. This to be done in parallel with the contribution. Results from few python files showed significant boost to runtime.
+
+## Week 0 Progress
+1. I reused the [script.py](https://github.com/hastagAB/SPDX-OSS-Dataset/blob/master/script.py) file to split the files in different combination of paras that will create its combinations: like para1+para3, para2+para4 after each traversal.
+2. Different org licenses are 60-70% and the ones with different version are 90% similar. So to the splitted files, keywords and regex of the specific license_header can be added.
+3. Tested Intxeger performance on the regex from STRINGS.in file. We are able to generate "Nsamples", and add it to all the paras, the randomness could be minimized.
 <br />`x = intxeger.build(r"motosoto open source licen[cs]e =FEW= (v|version )0\.?9\.?1")`
 <br />`print(x.sample(N=5))`
 <br />**_Output_** : ['motosoto open source license =FEW= version 0.9.1', 'motosoto open source licence =FEW= version 0.9.1', 'motosoto open source licence =FEW= v0.91', 'motosoto open source license =FEW= v0.91', 'motosoto open source license =FEW= v0.9.1']
-
-4. To make the generated paras different unique, I have to just make sure that Nsample generated using regex are unique.
+4. Generated statements in Nsamples were unique which will automatically make the generated text files unique.
 5. The number of datasets generated will depend on the number of paras + Nsamples.
 6. Regex from SPDX released [licenses.json](https://spdx.org/licenses/licenses.json) and [exceptions.json](https://spdx.org/licenses/exceptions.json) can be extracted by redirecting to detailsUrl of JSON file -> standardLicenseTemplate (regex) -> licenseText (complete text).
-## Workbook for the Week
-1. [Workbook-1.ipynb](https://colab.research.google.com/drive/1Q49H5RhZ8Z6aG6EYQJlxbo4JOvAg8K0v?usp=sharing)
-2. [Workbook-2.ipynb](https://colab.research.google.com/drive/1z6X27pGzDIO2dHdfwYnpWZy1kYhEK4Th?usp=sharing)
+
+## Work Sample 
+1. [Texts-Intxeger.ipynb](https://colab.research.google.com/drive/1Q49H5RhZ8Z6aG6EYQJlxbo4JOvAg8K0v?usp=sharing)
+2. [Texts-difflibraries.ipynb](https://colab.research.google.com/drive/1z6X27pGzDIO2dHdfwYnpWZy1kYhEK4Th?usp=sharing)
+
+## Conclusion and Further Plans
+Implementation of Intxeger on one of the licenses and generating files using it.
