@@ -18,12 +18,12 @@ Omar AbdelSamea
 2. Python library to be used in text generation using regex - Xeger/Intxeger
 3. To reuse [Script](https://github.com/hastagAB/SPDX-OSS-Dataset/blob/master/script.py) to n-gram the paragraphs of license texts and to generate different permutations and combinations of them.
 4. Regex of different licenses can be extracted from [licenses.json](https://spdx.org/licenses/licenses.json), [exceptions.json](https://spdx.org/licenses/exceptions.json), or [STRINGS.in](https://github.com/fossology/fossology/blob/master/src/nomos/agent/STRINGS.in)
-5. Shifting the codebase of Atarashi to dask/vaex which will boost the runtime. This to be done in parallel with the contribution. Results from few python files showed significant boost to runtime.
+5. Shifting the codebase of Atarashi to dask/vaex will boost the runtime. This to be done in parallel with the contribution. Results from few python files showed a significant boost to runtime.
 
 ## Week 0 Progress
-1. I reused the [script.py](https://github.com/hastagAB/SPDX-OSS-Dataset/blob/master/script.py) file to split the files in different combination of paras that will create its combinations: like para1+para3, para2+para4 after each traversal.
-2. Different org licenses are 60-70% and the ones with different version are 90% similar. So to the splitted files, keywords and regex of the specific license_header can be added.
-3. Tested Intxeger performance on the regex from STRINGS.in file. We are able to generate "Nsamples", and add it to all the paras, the randomness could be minimized.
+1. I reused the [script.py](https://github.com/hastagAB/SPDX-OSS-Dataset/blob/master/script.py) file to split the files in different combinations of paras that will create its combinations: like para1+para3, para2+para4 after each traversal.
+2. Different org licenses are 60-70% and the ones with different versions are 90% similar. So to the split files, keywords and regex of the specific license_header can be added.
+3. Tested Intxeger performance on the regex from STRINGS.in file. We are able to generate "Nsamples", and add them to all the paras, the randomness could be minimized.
 <br />`x = intxeger.build(r"motosoto open source licen[cs]e =FEW= (v|version )0\.?9\.?1")`
 <br />`print(x.sample(N=5))`
 <br />**_Output_** : ['motosoto open source license =FEW= version 0.9.1', 'motosoto open source licence =FEW= version 0.9.1', 'motosoto open source licence =FEW= v0.91', 'motosoto open source license =FEW= v0.91', 'motosoto open source license =FEW= v0.9.1']
