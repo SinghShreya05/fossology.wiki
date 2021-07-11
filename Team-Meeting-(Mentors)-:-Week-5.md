@@ -1,0 +1,31 @@
+## Attendees
+Gaurav Mishra\
+Anupam Ghosh\
+Klaus Gmeinwieser\
+Vasudev Maduri\
+Shreya Singh\
+Kaushlendra Pratap Singh\
+Omar AbdelSamea
+
+## Discussions
+1. Validate generated files through nomos using the terminal, n-gram generated around 300000 files and Markov generated 134000 files.
+2. Included Multiprocessing to the scripts to generate text files, to speed up the process.
+3. Using different text Augmentations libraries such as Augly to reduces biasedness from the dataset. Compared results on one of the licenses.
+4. Augly simulate_typos and ReplaceSimilarUnicodeChars to be used for further text augmentation.
+5. Segregation of files after getting nomos validated into different folders.
+
+## Week 5 Progress
+1. Validated Markov and N-gram files through terminals. Since the dataset was large, used multiple cores for the validation.
+2. Updated my scripts to automate the entire process. 
+3. Apart from SPDX licenses, will be implementing the exact approach to other licenses present in Fossology Database. Extracted license_header and texts from the [JSON_file](https://raw.githubusercontent.com/fossology/fossology/master/install/db/licenseRef.json)
+5. Working on a script to remove the discarded files from the validated files and segregate the correctly labeled files.
+
+## Worksamples
+1. [augly_implementation](https://colab.research.google.com/drive/1Tz1EXJffeoBj5lguDYse5UHP0EhXIemE?usp=sharing)
+2. [validation-jaccard](https://colab.research.google.com/drive/1DfSj4-qqG8_w0CnE_AHizOnEdjF28i9-?usp=sharing)
+3. [Sample-Script-GeneratingFiles](https://colab.research.google.com/drive/16Og4cYnh5YXEc1Oyc9mx1Ezm18lD7Ro7)
+4. [final_script_markov](https://colab.research.google.com/drive/1uMmpGyaARZKaC-XlvAI_q836bKaTcfJi?usp=sharing)
+5. [final_script_ngram](https://colab.research.google.com/drive/1C9ogZWaaMvSuvYJavwOoVM_kP-lI_cGA?usp=sharing)
+
+## Conclusion and Further Plans
+Segregate validated files in different folders and carry on with Augly implementation.
