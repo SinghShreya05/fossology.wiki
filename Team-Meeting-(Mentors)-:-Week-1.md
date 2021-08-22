@@ -1,17 +1,14 @@
-## Attendees
-Anupam Ghosh
-<br />
-Gaurav Mishra
-<br />
-Vasudev
-<br />
-Ayush Bharadwaj
-<br />
-Shreya Singh
-<br />
-Kaushlendra Pratap Singh
-<br />
-Omar AbdelSamea
+### Attendees
+
+- [Gaurav Mishra ](https://github.com/GMishx)
+- [Anupam Ghosh ](https://github.com/ag4ums)
+- [Michael C. Jaeger](https://github.com/mcjaeger)
+- [Shaheem Azmal ](https://github.com/shaheemazmalmmd)
+- [Ayush Bhardwaj ](https://github.com/hastagAB)
+- [Vasudev Maduri ](https://github.com/vasudevmaduri)
+- [Omar Mohamed ](https://github.com/OmarAbdelSamea)
+- [Kaushlendra Pratap ](https://github.com/Kaushl2208)
+- [Shreya Singh ](https://github.com/SinghShreya05)
 
 ## Discussions
 1. Brainstormed on various ways through which dataset can be generated, and broke it down into different parts.
