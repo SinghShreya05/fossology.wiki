@@ -20,7 +20,7 @@
 
 ### Week-8 Progress
 1. Updated the [Scripts](https://github.com/SinghShreya05/Minerva-Dataset-Generation/tree/main/Download-licenses-Script) to download the licenses.
-2. Alternative code to ngram done and pushed to [repo](https://github.com/SinghShreya05/Minerva-Dataset-Generation)
+2. Alternative code to ngram done and pushed to [Minerva](https://github.com/fossology/Minerva-Dataset-Generation)
 3. Fixing Initial Split and similar files deletion
 
 ## Conclusion and Further Plans
