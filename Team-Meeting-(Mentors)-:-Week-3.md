@@ -1,11 +1,14 @@
-## Attendees
-Gaurav Mishra\
-Anupam Ghosh\
-Klaus Gmeinwieser\
-Vasudev Maduri\
-Shreya Singh\
-Kaushlendra Pratap Singh\
-Omar AbdelSamea
+### Attendees
+
+- [Gaurav Mishra ](https://github.com/GMishx)
+- [Anupam Ghosh ](https://github.com/ag4ums)
+- [Michael C. Jaeger](https://github.com/mcjaeger)
+- [Shaheem Azmal ](https://github.com/shaheemazmalmmd)
+- [Ayush Bhardwaj ](https://github.com/hastagAB)
+- [Vasudev Maduri ](https://github.com/vasudevmaduri)
+- [Omar Mohamed ](https://github.com/OmarAbdelSamea)
+- [Kaushlendra Pratap ](https://github.com/Kaushl2208)
+- [Shreya Singh ](https://github.com/SinghShreya05)
 
 ## Discussions
 1. Using Nomos for baseline validation of generated text files of licenses and compare results.
